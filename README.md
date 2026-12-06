@@ -18,7 +18,7 @@ The sensors and devices are simulated. The comfort model and energy figures come
 ### 2. Get the code
 
 ```bash
-git clone <repo-url> sejuk
+git clone https://github.com/PlayinFancy/demo.git sejuk
 cd sejuk
 npm install
 ```
