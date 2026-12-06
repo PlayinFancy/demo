@@ -12,7 +12,7 @@ The sensors and devices are simulated. The comfort model and energy figures come
 
 ### 1. Install the tools (once)
 
-- **Node.js 22.13 or newer** from https://nodejs.org (check with `node -v`)
+- **Node.js 22.13 or newer**, Node 24 recommended. Check with `node -v`. On Node 20 the server crashes with `Promise.withResolvers is not a function`. If you use nvm, run `nvm install` in the project folder and it picks the version from `.nvmrc`. Otherwise install Node 24 LTS from https://nodejs.org.
 - **Expo Go** on your phone, from the App Store or Google Play
 
 ### 2. Get the code
